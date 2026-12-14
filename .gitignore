@@ -1,0 +1,11 @@
+*.rel
+*.ihx
+*.sym
+*.lst
+*.map
+*.noi
+*.lk
+*.asm
+*.rst
+shots/
+__pycache__/

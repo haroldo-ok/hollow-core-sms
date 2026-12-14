@@ -1,0 +1,37 @@
+symbols hollowcore.noi
+echo == music keeps exact tempo through lag, item screens, map redraws and boss start
+run 60
+print sound_ticks
+tap 2
+run 30
+psglog /tmp/psg.log
+echo -- laggy walk through the start cave
+hold left
+waituntil px < 36 600 s16
+hold none
+echo -- pause map (display-off redraws in and out)
+pause
+run 40
+pause
+run 40
+echo -- item screen (blocking page) for the Blaster
+poke px 3000
+poke py 530
+run 200
+poke px 186
+poke py 544
+waituntil weapons_owned == 1 300 w1
+run 60
+tap 1
+run 60
+psgstop
+echo -- boss music
+poke hp 99 w1
+poke invuln 250 w1
+poke px 1904
+poke py 352
+waituntil boss_hp == 24 900 w1
+psglog /tmp/psg_boss.log
+run 240
+psgstop
+print sound_ticks

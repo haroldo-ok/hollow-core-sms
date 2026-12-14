@@ -1,0 +1,54 @@
+symbols hollowcore.noi
+echo == boot: title screen
+run 120
+expectvdp display 1
+expect game_state == 0 w1
+expectcolors 8
+screenshot shots/01_title.ppm
+echo == start
+tap 2
+run 40
+expect game_state == 1 w1
+expect hp == 6 w1
+screenshot shots/02_start.ppm
+echo == controller: run left through the cave to the ladder
+hold left
+waituntil px < 36 600 s16
+hold none
+run 4
+print px s16
+echo == controller: climb down into the blaster cave
+hold down
+waituntil py > 530 400 s16
+waituntil grounded == 1 300 w1
+hold none
+run 10
+print py s16
+screenshot shots/03_cave.ppm
+echo == controller: run right, jump the rock, grab the Blaster
+hold right
+waituntil px > 120 300 s16
+hold right+2
+run 24
+hold right
+waituntil weapons_owned == 1 300 w1
+hold none
+run 45
+screenshot shots/04_item_blaster.ppm
+tap 1
+run 30
+expect game_state == 1 w1
+echo == controller: shoot the blue blocks guarding the crystal ladder
+poke px 660
+poke py 352
+poke facing 0 w1
+run 120
+waituntil grounded == 1 100 w1
+tap 1
+run 15
+tap 1
+run 15
+tap 1
+run 15
+expect cleared+357 != 0 w1
+screenshot shots/05_blocks.ppm

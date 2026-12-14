@@ -1,0 +1,369 @@
+symbols hollowcore.noi
+run 100
+tap 2
+run 40
+poke cur_area 0 w1
+poke boss_dead 5 w1
+poke abilities 32 w1
+poke px 1000
+poke py 400
+run 3
+pause
+run 20
+pause
+run 20
+poke px 408
+poke py 464
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+poke px 408
+poke py 464
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+dumpstate /tmp/sc_0a.bin
+run 120
+dumpstate /tmp/sc_0.bin
+poke px 248
+poke py 608
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+poke px 248
+poke py 608
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+dumpstate /tmp/sc_1a.bin
+run 120
+dumpstate /tmp/sc_1.bin
+poke px 292
+poke py 434
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+poke px 292
+poke py 434
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+dumpstate /tmp/sc_2a.bin
+run 120
+dumpstate /tmp/sc_2.bin
+poke px 1293
+poke py 119
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+poke px 1293
+poke py 119
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+dumpstate /tmp/sc_3a.bin
+run 120
+dumpstate /tmp/sc_3.bin
+poke px 1139
+poke py 279
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+poke px 1139
+poke py 279
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+dumpstate /tmp/sc_4a.bin
+run 120
+dumpstate /tmp/sc_4.bin
+poke px 176
+poke py 148
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+poke px 176
+poke py 148
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+dumpstate /tmp/sc_5a.bin
+run 120
+dumpstate /tmp/sc_5.bin
+poke px 988
+poke py 488
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+poke px 988
+poke py 488
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+dumpstate /tmp/sc_6a.bin
+run 120
+dumpstate /tmp/sc_6.bin
+poke px 243
+poke py 306
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+poke px 243
+poke py 306
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+dumpstate /tmp/sc_7a.bin
+run 120
+dumpstate /tmp/sc_7.bin
+poke px 285
+poke py 624
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+poke px 285
+poke py 624
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+dumpstate /tmp/sc_8a.bin
+run 120
+dumpstate /tmp/sc_8.bin
+poke px 969
+poke py 120
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+poke px 969
+poke py 120
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+dumpstate /tmp/sc_9a.bin
+run 120
+dumpstate /tmp/sc_9.bin
+poke px 30
+poke py 30
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+poke px 30
+poke py 30
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+dumpstate /tmp/sc_10a.bin
+run 120
+dumpstate /tmp/sc_10.bin
+poke px 2000
+poke py 920
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+poke px 2000
+poke py 920
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+dumpstate /tmp/sc_11a.bin
+run 120
+dumpstate /tmp/sc_11.bin
+poke cur_area 1 w1
+poke boss_dead 31 w1
+poke abilities 32 w1
+poke px 1000
+poke py 1360
+run 3
+pause
+run 20
+pause
+run 20
+poke px 353
+poke py 1248
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+poke px 353
+poke py 1248
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+dumpstate /tmp/sc_12a.bin
+run 120
+dumpstate /tmp/sc_12.bin
+poke px 1391
+poke py 1662
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+poke px 1391
+poke py 1662
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+dumpstate /tmp/sc_13a.bin
+run 120
+dumpstate /tmp/sc_13.bin
+poke px 1293
+poke py 1083
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+poke px 1293
+poke py 1083
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+dumpstate /tmp/sc_14a.bin
+run 120
+dumpstate /tmp/sc_14.bin
+poke px 1281
+poke py 1619
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+poke px 1281
+poke py 1619
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+dumpstate /tmp/sc_15a.bin
+run 120
+dumpstate /tmp/sc_15.bin
+poke px 912
+poke py 1070
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+poke px 912
+poke py 1070
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+dumpstate /tmp/sc_16a.bin
+run 120
+dumpstate /tmp/sc_16.bin
+poke px 552
+poke py 1067
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+poke px 552
+poke py 1067
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+dumpstate /tmp/sc_17a.bin
+run 120
+dumpstate /tmp/sc_17.bin
+poke px 1240
+poke py 1156
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+poke px 1240
+poke py 1156
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+dumpstate /tmp/sc_18a.bin
+run 120
+dumpstate /tmp/sc_18.bin
+poke px 693
+poke py 1449
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+poke px 693
+poke py 1449
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+dumpstate /tmp/sc_19a.bin
+run 120
+dumpstate /tmp/sc_19.bin
+poke px 395
+poke py 1573
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+poke px 395
+poke py 1573
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+dumpstate /tmp/sc_20a.bin
+run 120
+dumpstate /tmp/sc_20.bin
+poke px 341
+poke py 1604
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+poke px 341
+poke py 1604
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+dumpstate /tmp/sc_21a.bin
+run 120
+dumpstate /tmp/sc_21.bin
+poke px 2000
+poke py 1880
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+poke px 2000
+poke py 1880
+poke invuln 200 w1
+poke hp 50 w1
+poke pvy 0
+run 3
+dumpstate /tmp/sc_22a.bin
+run 120
+dumpstate /tmp/sc_22.bin

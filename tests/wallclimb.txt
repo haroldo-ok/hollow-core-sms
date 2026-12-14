@@ -1,0 +1,128 @@
+echo == controller: wall-jump up the Grip Claws shaft
+poke px 1696
+poke py 352
+poke invuln 250 w1
+waituntil cam_x > 1500 600 s16
+run 40
+poke px 1680
+poke py 352
+run 20
+waituntil grounded == 1 100 w1
+hold right+2
+run 3
+hold right
+run 8
+hold right+2
+run 10
+hold right
+run 8
+hold right+2
+run 10
+hold right
+run 8
+hold right+2
+run 10
+hold right
+run 8
+hold right+2
+run 10
+hold right
+run 8
+hold right+2
+run 10
+hold right
+run 8
+hold right+2
+run 10
+hold right
+run 8
+hold right+2
+run 10
+hold right
+run 8
+hold right+2
+run 10
+hold right
+run 8
+hold right+2
+run 10
+hold right
+run 8
+hold right+2
+run 10
+hold right
+run 8
+hold right+2
+run 10
+hold right
+run 8
+hold right+2
+run 10
+hold right
+run 8
+hold right+2
+run 10
+hold right
+run 8
+hold right+2
+run 10
+hold right
+run 8
+hold right+2
+run 10
+hold right
+run 8
+hold right+2
+run 10
+hold right
+run 8
+hold right+2
+run 10
+hold right
+run 8
+hold right+2
+run 10
+hold right
+run 8
+hold right+2
+run 10
+hold right
+run 8
+hold right+2
+run 10
+hold right
+run 8
+hold right+2
+run 10
+hold right
+run 8
+hold right+2
+run 10
+hold right
+run 8
+hold right+2
+run 10
+hold right
+run 8
+hold right+2
+run 10
+hold right
+run 8
+hold right+2
+run 10
+hold right
+run 8
+hold right+2
+run 10
+hold none
+run 30
+print py s16
+expect py < 200 s16
+screenshot shots/06b_wallclimb.ppm
+echo == pause map
+pause
+run 30
+screenshot shots/06_map.ppm
+pause
+run 30
+expect game_state == 1 w1
